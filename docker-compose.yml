@@ -1,0 +1,9 @@
+services:
+  api-inventario:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      DB_PATH: /app/data/inventario.db
+    volumes:
+      - ./data:/app/data
